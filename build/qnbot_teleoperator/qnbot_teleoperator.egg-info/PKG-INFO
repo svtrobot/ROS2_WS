@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: qnbot-teleoperator
+Version: 0.0.0
+Summary: WebSocket远程控制器，接收外骨骼数据并转换为机器人关节命令
+Home-page: UNKNOWN
+Maintainer: user
+Maintainer-email: user@todo.todo
+License: TODO: License declaration
+Platform: UNKNOWN
+
+UNKNOWN
+

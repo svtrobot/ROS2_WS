@@ -1,0 +1,20 @@
+[0.012s] Invoking command in '/home/openarm/ros2_ws/build/openarm': CMAKE_PREFIX_PATH=/home/openarm/ros2_ws/install/openarm_hardware:/home/openarm/ros2_ws/install/openarm_description:/home/openarm/ros2_ws/install/openarm_bringup:/home/openarm/ros2_ws/install/openarm:/home/openarm/ros2_ws/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm -- -j8 -l8
+[0.048s] Invoked command in '/home/openarm/ros2_ws/build/openarm' returned '0': CMAKE_PREFIX_PATH=/home/openarm/ros2_ws/install/openarm_hardware:/home/openarm/ros2_ws/install/openarm_description:/home/openarm/ros2_ws/install/openarm_bringup:/home/openarm/ros2_ws/install/openarm:/home/openarm/ros2_ws/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm -- -j8 -l8
+[0.049s] Invoking command in '/home/openarm/ros2_ws/build/openarm': CMAKE_PREFIX_PATH=/home/openarm/ros2_ws/install/openarm_hardware:/home/openarm/ros2_ws/install/openarm_description:/home/openarm/ros2_ws/install/openarm_bringup:/home/openarm/ros2_ws/install/openarm:/home/openarm/ros2_ws/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm
+[0.058s] -- Install configuration: ""
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/ament_index/resource_index/package_run_dependencies/openarm
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/ament_index/resource_index/parent_prefix_path/openarm
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/environment/ament_prefix_path.sh
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/environment/ament_prefix_path.dsv
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/environment/path.sh
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/environment/path.dsv
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/local_setup.bash
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/local_setup.sh
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/local_setup.zsh
+[0.058s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/local_setup.dsv
+[0.058s] -- Installing: /home/openarm/ros2_ws/install/openarm/share/openarm/package.dsv
+[0.059s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/ament_index/resource_index/packages/openarm
+[0.059s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/cmake/openarmConfig.cmake
+[0.059s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/cmake/openarmConfig-version.cmake
+[0.059s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm/share/openarm/package.xml
+[0.060s] Invoked command in '/home/openarm/ros2_ws/build/openarm' returned '0': CMAKE_PREFIX_PATH=/home/openarm/ros2_ws/install/openarm_hardware:/home/openarm/ros2_ws/install/openarm_description:/home/openarm/ros2_ws/install/openarm_bringup:/home/openarm/ros2_ws/install/openarm:/home/openarm/ros2_ws/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm

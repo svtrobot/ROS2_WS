@@ -1,0 +1,5 @@
+[ 38%] Built target openarm_teleop_lib
+[ 53%] Built target comm_test
+[ 69%] Built target unilateral_control
+[100%] Built target gravity_comp
+[100%] Built target bilateral_control

@@ -1,0 +1,114 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "openarm_teleop",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "bilateral_control::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bilateral_control-f961607a38d335deef86.json",
+					"name" : "bilateral_control",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "comm_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-comm_test-7b1a199b569ff9a653f2.json",
+					"name" : "comm_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gravity_comp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gravity_comp-d44b320c70d5ff81a62a.json",
+					"name" : "gravity_comp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "openarm_teleop_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-openarm_teleop_lib-e8828ef7e90dba70f4ae.json",
+					"name" : "openarm_teleop_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "openarm_teleop_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-openarm_teleop_uninstall-cce507b74994f82195f3.json",
+					"name" : "openarm_teleop_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "unilateral_control::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-unilateral_control-d095066a6d0e6c2bb73e.json",
+					"name" : "unilateral_control",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e11ead78c656f77082ad.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/openarm/ros2_ws/build/openarm_teleop",
+		"source" : "/home/openarm/ros2_ws/src/openarm_teleop"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

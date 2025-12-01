@@ -1,0 +1,5 @@
+asyncio
+numpy
+pin
+setuptools
+websockets

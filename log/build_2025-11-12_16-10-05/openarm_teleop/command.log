@@ -1,0 +1,4 @@
+Invoking command in '/home/openarm/ros2_ws/build/openarm_teleop': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_teleop -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_teleop
+Invoked command in '/home/openarm/ros2_ws/build/openarm_teleop' returned '0': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_teleop -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_teleop
+Invoking command in '/home/openarm/ros2_ws/build/openarm_teleop': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8
+Invoked command in '/home/openarm/ros2_ws/build/openarm_teleop' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8

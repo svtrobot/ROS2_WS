@@ -1,0 +1,2 @@
+Invoking command in '/home/openarm/ros2_ws/build/openarm_teleop': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8
+Invoked command in '/home/openarm/ros2_ws/build/openarm_teleop' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8

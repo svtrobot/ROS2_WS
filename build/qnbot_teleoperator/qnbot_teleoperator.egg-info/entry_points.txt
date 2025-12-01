@@ -1,0 +1,9 @@
+[console_scripts]
+exo_protocol_parser = qnbot_teleoperator.exo_protocol_parser:main
+exo_retargeting_node = qnbot_teleoperator.exo_retargeting_node:main
+openarm_arm_joint_merger = qnbot_teleoperator.openarm_arm_joint_merger:main
+openarm_controller_bridge_node = qnbot_teleoperator.openarm_controller_bridge_node:main
+openarm_exo_tf_bridge_node = qnbot_teleoperator.openarm_exo_tf_bridge_node:main
+openarm_hardware_control_node = qnbot_teleoperator.openarm_hardware_control_node:main
+websocket_teleoperator = qnbot_teleoperator.websocket_teleoperator:main
+

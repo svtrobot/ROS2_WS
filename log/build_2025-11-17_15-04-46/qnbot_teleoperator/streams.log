@@ -1,0 +1,192 @@
+[0.868s] Invoking command in '/home/openarm/ros2_ws/src/qnbot_teleoperator': PYTHONPATH=/home/openarm/ros2_ws/build/qnbot_teleoperator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/qnbot_teleoperator build --build-base /home/openarm/ros2_ws/build/qnbot_teleoperator/build install --record /home/openarm/ros2_ws/build/qnbot_teleoperator/install.log --single-version-externally-managed install_data
+[1.098s] running egg_info
+[1.099s] creating ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info
+[1.100s] writing ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/PKG-INFO
+[1.100s] writing dependency_links to ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/dependency_links.txt
+[1.100s] writing entry points to ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/entry_points.txt
+[1.100s] writing requirements to ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/requires.txt
+[1.101s] writing top-level names to ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/top_level.txt
+[1.101s] writing manifest file '../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/SOURCES.txt'
+[1.106s] reading manifest file '../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/SOURCES.txt'
+[1.107s] writing manifest file '../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info/SOURCES.txt'
+[1.107s] running build
+[1.107s] running build_py
+[1.108s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build
+[1.108s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib
+[1.108s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.108s] copying qnbot_teleoperator/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.108s] copying qnbot_teleoperator/exo_retargeting_node.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.108s] copying qnbot_teleoperator/openarm_controller_bridge_node.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.108s] copying qnbot_teleoperator/openarm_arm_joint_merger.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.108s] copying qnbot_teleoperator/openarm_hardware_control_node.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.109s] copying qnbot_teleoperator/websocket_teleoperator.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.109s] copying qnbot_teleoperator/openarm_exo_tf_bridge_node.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator
+[1.109s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/protocol
+[1.109s] copying qnbot_teleoperator/protocol/exo_protocol_parser.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/protocol
+[1.109s] copying qnbot_teleoperator/protocol/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/protocol
+[1.109s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.109s] copying qnbot_teleoperator/openarm/dev_sn.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.109s] copying qnbot_teleoperator/openarm/mst_to_slave_all.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.109s] copying qnbot_teleoperator/openarm/openarm_manual_control_with_gravity.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.109s] copying qnbot_teleoperator/openarm/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] copying qnbot_teleoperator/openarm/openarm_manual_control.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] copying qnbot_teleoperator/openarm/mst_to_slave_visual.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] copying qnbot_teleoperator/openarm/damiao.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] copying qnbot_teleoperator/openarm/openarm_single_control.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] copying qnbot_teleoperator/openarm/urdf2xml.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm
+[1.110s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.110s] copying qnbot_teleoperator/openarm/src/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.111s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.111s] copying qnbot_teleoperator/openarm/mode/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.111s] creating /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/meshes
+[1.111s] copying qnbot_teleoperator/openarm/mode/meshes/__init__.py -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/meshes
+[1.112s] copying qnbot_teleoperator/openarm/src/usb_class.cpython-310-x86_64-linux-gnu.so -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.112s] copying qnbot_teleoperator/openarm/src/usb_class.cpython-38-x86_64-linux-gnu.so -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.117s] copying qnbot_teleoperator/openarm/src/usb_class.cpython-310-darwin.so -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.117s] copying qnbot_teleoperator/openarm/src/usb_class.cpython-38-aarch64-linux-gnu.so -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src
+[1.122s] copying qnbot_teleoperator/openarm/mode/openarm_bimanual.urdf -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/scene.xml -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/openarm_bimanual.xml -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/link7.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/link7_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/link3.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.122s] copying qnbot_teleoperator/openarm/mode/link4.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link1_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link4_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link2_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link5.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/body_link0_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link5_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link0_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/hand.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/link2.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.123s] copying qnbot_teleoperator/openarm/mode/finger.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/link6_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/link1.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/body_link0.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/link6.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/link3_symp.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.124s] copying qnbot_teleoperator/openarm/mode/link0.stl -> /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode
+[1.125s] running install
+[1.125s] running install_lib
+[1.126s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.126s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/protocol
+[1.126s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/protocol/exo_protocol_parser.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/protocol
+[1.126s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/protocol/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/protocol
+[1.126s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/exo_retargeting_node.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm_controller_bridge_node.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm_arm_joint_merger.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm_hardware_control_node.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.127s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/dev_sn.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mst_to_slave_all.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/openarm_manual_control_with_gravity.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.127s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/openarm_manual_control.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mst_to_slave_visual.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/damiao.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/openarm_single_control.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/urdf2xml.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm
+[1.128s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src/usb_class.cpython-310-x86_64-linux-gnu.so -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.128s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src/usb_class.cpython-38-x86_64-linux-gnu.so -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.132s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.133s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src/usb_class.cpython-310-darwin.so -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.133s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/src/usb_class.cpython-38-aarch64-linux-gnu.so -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src
+[1.138s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.138s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link7.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.138s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link7_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/openarm_bimanual.urdf -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link3.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link4.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link1_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.139s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link4_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link2_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link5.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/body_link0_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link5_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/scene.xml -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link0_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/hand.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.140s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode/meshes
+[1.140s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/meshes/__init__.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode/meshes
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link2.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/finger.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link6_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link1.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/body_link0.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link6.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link3_symp.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/link0.stl -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm/mode/openarm_bimanual.xml -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode
+[1.141s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/websocket_teleoperator.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.142s] copying /home/openarm/ros2_ws/build/qnbot_teleoperator/build/lib/qnbot_teleoperator/openarm_exo_tf_bridge_node.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator
+[1.142s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/protocol/exo_protocol_parser.py to exo_protocol_parser.cpython-310.pyc
+[1.142s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/protocol/__init__.py to __init__.cpython-310.pyc
+[1.143s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/__init__.py to __init__.cpython-310.pyc
+[1.143s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/exo_retargeting_node.py to exo_retargeting_node.cpython-310.pyc
+[1.148s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm_controller_bridge_node.py to openarm_controller_bridge_node.cpython-310.pyc
+[1.149s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm_arm_joint_merger.py to openarm_arm_joint_merger.cpython-310.pyc
+[1.150s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm_hardware_control_node.py to openarm_hardware_control_node.cpython-310.pyc
+[1.152s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/dev_sn.py to dev_sn.cpython-310.pyc
+[1.152s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mst_to_slave_all.py to mst_to_slave_all.cpython-310.pyc
+[1.159s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/openarm_manual_control_with_gravity.py to openarm_manual_control_with_gravity.cpython-310.pyc
+[1.160s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/__init__.py to __init__.cpython-310.pyc
+[1.160s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/openarm_manual_control.py to openarm_manual_control.cpython-310.pyc
+[1.160s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mst_to_slave_visual.py to mst_to_slave_visual.cpython-310.pyc
+[1.166s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/damiao.py to damiao.cpython-310.pyc
+[1.169s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/openarm_single_control.py to openarm_single_control.cpython-310.pyc
+[1.174s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/urdf2xml.py to urdf2xml.cpython-310.pyc
+[1.175s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/src/__init__.py to __init__.cpython-310.pyc
+[1.175s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode/__init__.py to __init__.cpython-310.pyc
+[1.175s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm/mode/meshes/__init__.py to __init__.cpython-310.pyc
+[1.175s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/websocket_teleoperator.py to websocket_teleoperator.cpython-310.pyc
+[1.178s] byte-compiling /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator/openarm_exo_tf_bridge_node.py to openarm_exo_tf_bridge_node.cpython-310.pyc
+[1.180s] running install_data
+[1.180s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/ament_index
+[1.180s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/ament_index/resource_index
+[1.180s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/ament_index/resource_index/packages
+[1.181s] copying resource/qnbot_teleoperator -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/ament_index/resource_index/packages
+[1.181s] copying package.xml -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator
+[1.181s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/websocket_teleoperator.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/exoskeleton_display.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/exo_retargeting.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/openarm_teleoperator.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/openarm_display.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.181s] copying launch/openarm_hardware_control.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.182s] copying launch/openarm_controller_bridge.launch.py -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/launch
+[1.182s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/config
+[1.182s] copying config/qnbot_teleoperator_config.yaml -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/config
+[1.182s] copying config/exoskeleton_display.rviz -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/config
+[1.182s] copying config/retargeting_OpenArm.yaml -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/config
+[1.182s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/config/target
+[1.182s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource
+[1.182s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/urdf
+[1.182s] copying resource/urdf/qnbot_exoskeleton.xacro -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/urdf
+[1.182s] copying resource/urdf/qnbot_exoskeleton_right.xacro -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/urdf
+[1.182s] copying resource/urdf/qnbot_exoskeleton_left.xacro -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/urdf
+[1.182s] creating /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.183s] copying resource/meshs/link7.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.183s] copying resource/meshs/link5.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.183s] copying resource/meshs/link8.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.183s] copying resource/meshs/link4.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.183s] copying resource/meshs/link3.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.184s] copying resource/meshs/link1.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.184s] copying resource/meshs/link2.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.185s] copying resource/meshs/link6.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.185s] copying resource/meshs/base_link.STL -> /home/openarm/ros2_ws/install/qnbot_teleoperator/share/qnbot_teleoperator/resource/meshs
+[1.186s] running install_egg_info
+[1.187s] Copying ../../build/qnbot_teleoperator/qnbot_teleoperator.egg-info to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages/qnbot_teleoperator-0.0.0-py3.10.egg-info
+[1.188s] running install_scripts
+[1.208s] Installing exo_protocol_parser script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing exo_retargeting_node script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing openarm_arm_joint_merger script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing openarm_controller_bridge_node script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing openarm_exo_tf_bridge_node script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing openarm_hardware_control_node script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.208s] Installing websocket_teleoperator script to /home/openarm/ros2_ws/install/qnbot_teleoperator/lib/qnbot_teleoperator
+[1.209s] writing list of installed files to '/home/openarm/ros2_ws/build/qnbot_teleoperator/install.log'
+[1.232s] Invoked command in '/home/openarm/ros2_ws/src/qnbot_teleoperator' returned '0': PYTHONPATH=/home/openarm/ros2_ws/build/qnbot_teleoperator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/openarm/ros2_ws/install/qnbot_teleoperator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/qnbot_teleoperator build --build-base /home/openarm/ros2_ws/build/qnbot_teleoperator/build install --record /home/openarm/ros2_ws/build/qnbot_teleoperator/install.log --single-version-externally-managed install_data

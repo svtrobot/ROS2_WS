@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/openarm-diagnosis.dir/setup/openarm_can_diagnosis.cpp.o -o openarm-diagnosis  libopenarm_can.a 

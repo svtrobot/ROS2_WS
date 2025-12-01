@@ -1,0 +1,37 @@
+[0.027s] Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+[0.097s] [ 62%] Built target openarm_can
+[0.126s] [ 87%] Built target motor-check
+[0.126s] [ 87%] Built target openarm-demo
+[0.127s] [100%] Built target openarm-diagnosis
+[0.158s] Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+[0.159s] Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can
+[0.168s] -- Install configuration: ""
+[0.168s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/libopenarm_can.a
+[0.169s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm
+[0.170s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can
+[0.170s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/arm_component.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/gripper_component.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/openarm.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_socket.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_device_collection.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_device.hpp
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor
+[0.171s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_control.hpp
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device_collection.hpp
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device.hpp
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor.hpp
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets.cmake
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets-noconfig.cmake
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfig.cmake
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANVersion.cmake
+[0.172s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/lib/pkgconfig/openarm-can.pc
+[0.173s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/motor-check
+[0.173s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/openarm-demo
+[0.173s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/change_baudrate.py
+[0.173s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/configure_socketcan.sh
+[0.174s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/configure_socketcan_4_arms.sh
+[0.174s] -- Up-to-date: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/set_zero.sh
+[0.195s] Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can

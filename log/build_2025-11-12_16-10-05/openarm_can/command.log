@@ -1,0 +1,6 @@
+Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_can -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_can
+Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_can -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_can
+Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can
+Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can

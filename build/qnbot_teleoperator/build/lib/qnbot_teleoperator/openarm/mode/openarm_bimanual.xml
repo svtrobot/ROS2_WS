@@ -1,0 +1,271 @@
+<mujoco model="openarm_visual_fixed">
+  <!-- 编译器配置：弧度制、STL文件路径、自动碰撞边界 -->
+  <compiler angle="radian" meshdir="" autolimits="true"/>
+
+  <!-- 资源定义：所有STL网格 -->
+  <asset>
+    <!-- 基座与机身网格 -->
+    <mesh name="body_link0_symp" content_type="model/stl" file="body_link0_symp.stl" scale="0.001 0.001 0.001"/>
+    <!-- 左臂网格 -->
+    <mesh name="link0_symp" content_type="model/stl" file="link0_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link1_symp" content_type="model/stl" file="link1_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link2_symp" content_type="model/stl" file="link2_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link3_symp" content_type="model/stl" file="link3_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link4_symp" content_type="model/stl" file="link4_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link5_symp" content_type="model/stl" file="link5_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link6_symp" content_type="model/stl" file="link6_symp.stl" scale="0.001 -0.001 0.001"/>
+    <mesh name="link7_symp" content_type="model/stl" file="link7_symp.stl" scale="0.001 -0.001 0.001"/>
+    <!-- 右臂网格 -->
+    <mesh name="link0_symp1" content_type="model/stl" file="link0_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link1_symp1" content_type="model/stl" file="link1_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link2_symp1" content_type="model/stl" file="link2_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link3_symp1" content_type="model/stl" file="link3_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link5_symp1" content_type="model/stl" file="link5_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link6_symp1" content_type="model/stl" file="link6_symp.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link7_symp1" content_type="model/stl" file="link7_symp.stl" scale="0.001 0.001 0.001"/>
+    <!-- 手部与手指网格 -->
+    <mesh name="hand" content_type="model/stl" file="hand.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="finger" content_type="model/stl" file="finger.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="finger1" content_type="model/stl" file="finger.stl" scale="0.001 -0.001 0.001"/>
+  </asset>
+
+  <!-- 默认参数配置 -->
+  <default>
+    <!-- 执行器参数分组 -->
+    <default class="ratio_base">
+      <general gainprm="200" biasprm="0 -12 -20" forcerange="-40 40"/>
+    </default>
+    <default class="ratio_mid">
+      <general gainprm="150" biasprm="0 -8 -16" forcerange="-27 27"/>
+    </default>
+    <default class="ratio_end">
+      <general gainprm="100" biasprm="0 -6 -10" forcerange="-10 10"/>
+    </default>
+    <default class="ratio_finger">
+      <general gainprm="50" biasprm="0 -5 -5" forcerange="-8 8"/>
+    </default>
+
+    <!-- 视觉几何默认：STL网格，不参与碰撞 -->
+    <default class="visual_geom">
+      <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+    </default>
+
+    <!-- 碰撞几何默认 -->
+    <default class="collision_geom">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" rgba="0.8 0.6 0.4 0.3"/>
+    </default>
+
+    <!-- 关节默认配置 -->
+    <default class="joint_default">
+      <joint damping="0.2" frictionloss="0.05" armature="0.01"/>
+    </default>
+  </default>
+
+  <!-- 世界体 -->
+  <worldbody>
+    <!-- 基座：只保留视觉几何体，删除碰撞几何体 -->
+    <geom name="base_visual" type="mesh" mesh="body_link0_symp" class="visual_geom"/>
+    
+    <!-- 左臂link0（固定在基座上的部分） -->
+    <geom name="openarm_left_link0_visual" pos="0 0.031 0.698" quat="0.707105 -0.707108 0 0" 
+          type="mesh" mesh="link0_symp" class="visual_geom"/>
+    <geom name="openarm_left_link0_collision" pos="0 0.031 0.698" quat="0.707105 -0.707108 0 0" 
+          type="mesh" mesh="link0_symp" class="collision_geom"/>
+    
+    <!-- 右臂link0（固定在基座上的部分） -->
+    <geom name="openarm_right_link0_visual" pos="0 -0.031 0.698" quat="0.707105 0.707108 0 0" 
+          type="mesh" mesh="link0_symp1" class="visual_geom"/>
+    <geom name="openarm_right_link0_collision" pos="0 -0.031 0.698" quat="0.707105 0.707108 0 0" 
+          type="mesh" mesh="link0_symp1" class="collision_geom"/>
+
+    <!-- 左臂运动链 -->
+    <body name="openarm_left_link1" pos="0 0.0935 0.698" quat="0.707105 -0.707108 0 0">
+      <inertial pos="0.00114677 -3.31999e-05 0.0539528" quat="0.999653 0.00178277 0.0262159 -0.0018256" 
+                mass="1.14167" diaginertia="0.00156853 0.001273 0.00101447"/>
+      <joint name="openarm_left_joint1" pos="0 0 0" axis="0 0 1" range="-3.49066 1.39626" class="joint_default"/>
+      
+      <geom name="left_link1_visual" type="mesh" mesh="link1_symp" pos="0 0 -0.0625" class="visual_geom"/>
+      <geom name="left_link1_collision" type="mesh" mesh="link1_symp" pos="0 0 -0.0625" class="collision_geom"/>
+
+      <body name="openarm_left_link2" pos="-0.0301 0 0.06" quat="0.707107 -0.707107 0 0">
+        <inertial pos="0.00839629 2.01451e-08 0.0325665" quat="0.966167 0.00423301 0.257864 0.00305037" 
+                  mass="0.277509" diaginertia="0.000421651 0.000376006 0.000169343"/>
+        <joint name="openarm_left_joint2" pos="0 0 0" axis="-1 0 0" range="-3.31613 0.174533" class="joint_default"/>
+        
+        <geom name="left_link2_visual" type="mesh" mesh="link2_symp" pos="0.0301 0 -0.1225" class="visual_geom"/>
+        <geom name="left_link2_collision" type="mesh" mesh="link2_symp" pos="0.0301 0 -0.1225" class="collision_geom"/>
+
+        <body name="openarm_left_link3" pos="0.0301 0 0.06625">
+          <inertial pos="-0.00210475 -0.000554909 0.0904747" quat="0.999951 -0.00493243 -0.00144148 0.00846755" 
+                    mass="1.07386" diaginertia="0.00437205 0.00431934 0.000660613"/>
+          <joint name="openarm_left_joint3" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" class="joint_default"/>
+          
+          <geom name="left_link3_visual" type="mesh" mesh="link3_symp" pos="0 0 -0.18875" quat="1 0 0 0" class="visual_geom"/>
+          <geom name="left_link3_collision" type="mesh" mesh="link3_symp" pos="0 0 -0.18875" quat="1 0 0 0" class="collision_geom"/>
+
+          <body name="openarm_left_link4" pos="0 0.0315 0.15375">
+            <inertial pos="-0.00290068 -0.0303058 0.0633964" quat="0.994282 0.0996876 0.0329726 -0.0194356" 
+                      mass="0.634853" diaginertia="0.000624355 0.000518596 0.000325049"/>
+            <joint name="openarm_left_joint4" pos="0 0 0" axis="0 1 0" range="0 2.44346" class="joint_default"/>
+            
+            <geom name="left_link4_visual" type="mesh" mesh="link4_symp" pos="0 -0.0315 -0.3425" class="visual_geom"/>
+            <geom name="left_link4_collision" type="mesh" mesh="link4_symp" pos="0 -0.0315 -0.3425" class="collision_geom"/>
+
+            <body name="openarm_left_link5" pos="0 -0.0315 0.0955">
+              <inertial pos="-0.00304967 -0.00088669 0.0430798" quat="0.583368 -0.0362076 0.0020034 0.811398" 
+                        mass="0.615659" diaginertia="0.000448064 0.000420549 0.000323387"/>
+              <joint name="openarm_left_joint5" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" class="joint_default"/>
+              
+              <geom name="left_link5_visual" type="mesh" mesh="link5_symp" pos="0 0 -0.438" quat="1 0 0 0" class="visual_geom"/>
+              <geom name="left_link5_collision" type="mesh" mesh="link5_symp" pos="0 0 -0.438" quat="1 0 0 0" class="collision_geom"/>
+
+              <body name="openarm_left_link6" pos="0.0375 0 0.1205">
+                <inertial pos="-0.0371366 -0.000332305 -9.49837e-05" quat="0.162305 0.716462 0.124543 0.666955" 
+                          mass="0.475203" diaginertia="0.000159518 0.000156606 0.000142875"/>
+                <joint name="openarm_left_joint6" pos="0 0 0" axis="1 0 0" range="-0.785398 0.785398" class="joint_default"/>
+                
+                <geom name="left_link6_visual" type="mesh" mesh="link6_symp" pos="-0.0375 0 -0.5585" quat="1 0 0 0" class="visual_geom"/>
+                <geom name="left_link6_collision" type="mesh" mesh="link6_symp" pos="-0.0375 0 -0.5585" quat="1 0 0 0" class="collision_geom"/>
+
+                <body name="openarm_left_link7" pos="-0.0375 0 0">
+                  <inertial pos="3.92637e-05 -0.00637283 0.0955045" quat="0.997514 -0.0704491 -0.000870993 0.00122341" 
+                            mass="0.815977" diaginertia="0.00166281 0.00126073 0.000624496"/>
+                  <joint name="openarm_left_joint7" pos="0 0 0" axis="0 -1 0" range="-1.5708 1.5708" class="joint_default"/>
+                  
+                  <geom name="left_link7_visual" type="mesh" mesh="link7_symp" pos="0 0 -0.5585" class="visual_geom"/>
+                  <geom name="left_link7_collision" type="mesh" mesh="link7_symp" pos="0 0 -0.5585" class="collision_geom"/>
+                  <geom name="left_hand_visual" type="mesh" mesh="hand" pos="0 0 -0.5584" quat="1 0 0 0" class="visual_geom"/>
+                  <geom name="left_hand_collision" type="mesh" mesh="hand" pos="0 0 -0.5584" quat="1 0 0 0" class="collision_geom"/>
+
+                  <!-- 左臂右手指 -->
+                  <body name="openarm_left_right_finger" pos="0 -0.006 0.18">
+                    <inertial pos="0.0064528 -0.01702 0.0219685" quat="0.923879 0.000166419 -0.000401772 0.382683" 
+                              mass="0.015" diaginertia="0.0001 0.0001 0.00005"/>
+                    <joint name="openarm_left_finger_joint1" pos="0 0 0" axis="0 -1 0" type="slide" range="0 0.044" class="joint_default"/>
+                    <geom name="left_right_finger_visual" type="mesh" mesh="finger1" pos="0 0.05 -0.673001" class="visual_geom"/>
+                  </body>
+
+                  <!-- 左臂左手指 -->
+                  <body name="openarm_left_left_finger" pos="0 0.006 0.18">
+                    <inertial pos="0.0064528 0.01702 0.0219685" mass="0.015" diaginertia="0.0001 0.0001 0.00005"/>
+                    <joint name="openarm_left_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" range="0 0.044" class="joint_default"/>
+                    <geom name="left_left_finger_visual" type="mesh" mesh="finger" pos="0 -0.05 -0.673001" class="visual_geom"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+
+    <!-- 右臂运动链 -->
+    <body name="openarm_right_link1" pos="0 -0.0935 0.698" quat="0.707105 0.707108 0 0">
+      <inertial pos="0.00114677 3.31999e-05 0.0539528" quat="0.999653 0.00178277 0.0262159 -0.0018256" 
+                mass="1.14167" diaginertia="0.00156853 0.001273 0.00101447"/>
+      <joint name="openarm_right_joint1" pos="0 0 0" axis="0 0 1" range="-1.39626 3.49066" class="joint_default"/>
+      
+      <geom name="right_link1_visual" type="mesh" mesh="link1_symp1" pos="0 0 -0.0625" class="visual_geom"/>
+      <geom name="right_link1_collision" type="mesh" mesh="link1_symp1" pos="0 0 -0.0625" class="collision_geom"/>
+
+      <body name="openarm_right_link2" pos="-0.0301 0 0.06" quat="0.707107 0.707107 0 0">
+        <inertial pos="0.00839629 -2.01451e-08 0.0325665" quat="0.966167 0.00423301 0.257864 0.00305037" 
+                  mass="0.277509" diaginertia="0.000421651 0.000376006 0.000169343"/>
+        <joint name="openarm_right_joint2" pos="0 0 0" axis="-1 0 0" range="-0.174533 3.31613" class="joint_default"/>
+        
+        <geom name="right_link2_visual" type="mesh" mesh="link2_symp1" pos="0.0301 0 -0.1225" quat="1 0 0 0" class="visual_geom"/>
+        <geom name="right_link2_collision" type="mesh" mesh="link2_symp1" pos="0.0301 0 -0.1225" quat="1 0 0 0" class="collision_geom"/>
+
+        <body name="openarm_right_link3" pos="0.0301 0 0.06625">
+          <inertial pos="-0.00210475 0.000554909 0.0904747" quat="0.999951 -0.00493243 -0.00144148 0.00846755" 
+                    mass="1.07386" diaginertia="0.00437205 0.00431934 0.000660613"/>
+          <joint name="openarm_right_joint3" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" class="joint_default"/>
+          
+          <geom name="right_link3_visual" type="mesh" mesh="link3_symp1" pos="0 0 -0.18875" quat="1 0 0 0" class="visual_geom"/>
+          <geom name="right_link3_collision" type="mesh" mesh="link3_symp1" pos="0 0 -0.18875" quat="1 0 0 0" class="collision_geom"/>
+
+          <body name="openarm_right_link4" pos="0 0.0315 0.15375">
+            <inertial pos="-0.00290068 -0.0303058 0.0633964" quat="0.994282 0.0996876 0.0329726 -0.0194356" 
+                      mass="0.634853" diaginertia="0.000624355 0.000518596 0.000325049"/>
+            <joint name="openarm_right_joint4" pos="0 0 0" axis="0 1 0" range="0 2.44346" class="joint_default"/>
+            
+            <geom name="right_link4_visual" type="mesh" mesh="link4_symp" pos="0 -0.0315 -0.3425" class="visual_geom"/>
+            <geom name="right_link4_collision" type="mesh" mesh="link4_symp" pos="0 -0.0315 -0.3425" class="collision_geom"/>
+
+            <body name="openarm_right_link5" pos="0 -0.0315 0.0955">
+              <inertial pos="-0.00304967 0.00088669 0.0430798" quat="0.583368 -0.0362076 0.0020034 0.811398" 
+                        mass="0.615659" diaginertia="0.000448064 0.000420549 0.000323387"/>
+              <joint name="openarm_right_joint5" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" class="joint_default"/>
+              
+              <geom name="right_link5_visual" type="mesh" mesh="link5_symp1" pos="0 0 -0.438" quat="1 0 0 0" class="visual_geom"/>
+              <geom name="right_link5_collision" type="mesh" mesh="link5_symp1" pos="0 0 -0.438" quat="1 0 0 0" class="collision_geom"/>
+
+              <body name="openarm_right_link6" pos="0.0375 0 0.1205">
+                <inertial pos="-0.0371366 0.000332305 -9.49837e-05" quat="0.162305 0.716462 0.124543 0.666955" 
+                          mass="0.475203" diaginertia="0.000159518 0.000156606 0.000142875"/>
+                <joint name="openarm_right_joint6" pos="0 0 0" axis="1 0 0" range="-0.785398 0.785398" class="joint_default"/>
+                
+                <geom name="right_link6_visual" type="mesh" mesh="link6_symp1" pos="-0.0375 0 -0.5585" quat="1 0 0 0" class="visual_geom"/>
+                <geom name="right_link6_collision" type="mesh" mesh="link6_symp1" pos="-0.0375 0 -0.5585" quat="1 0 0 0" class="collision_geom"/>
+
+                <body name="openarm_right_link7" pos="-0.0375 0 0">
+                  <inertial pos="3.92637e-05 0.00808857 0.0955045" quat="0.988597 0.15057 -0.000989575 0.00195728" 
+                            mass="0.815977" diaginertia="0.00164256 0.00131617 0.000548805"/>
+                  <joint name="openarm_right_joint7" pos="0 0 0" axis="0 1 0" range="-1.5708 1.5708" class="joint_default"/>
+                  
+                  <geom name="right_link7_visual" type="mesh" mesh="link7_symp1" pos="0 0 -0.5585" class="visual_geom"/>
+                  <geom name="right_link7_collision" type="mesh" mesh="link7_symp1" pos="0 0 -0.5585" class="collision_geom"/>
+                  <geom name="right_hand_visual" type="mesh" mesh="hand" pos="0 0 -0.5584" quat="1 0 0 0" class="visual_geom"/>
+                  <geom name="right_hand_collision" type="mesh" mesh="hand" pos="0 0 -0.5584" quat="1 0 0 0" class="collision_geom"/>
+
+                  <!-- 右臂右手指 -->
+                  <body name="openarm_right_right_finger" pos="0 -0.006 0.18">
+                    <inertial pos="0.0064528 -0.01702 0.0219685" quat="0.923879 0.000166419 -0.000401772 0.382683" 
+                              mass="0.015" diaginertia="0.0001 0.0001 0.00005"/>
+                    <joint name="openarm_right_finger_joint1" pos="0 0 0" axis="0 -1 0" type="slide" range="0 0.044" class="joint_default"/>
+                    <geom name="right_right_finger_visual" type="mesh" mesh="finger1" pos="0 0.05 -0.673001" class="visual_geom"/>
+                  </body>
+
+                  <!-- 右臂左手指 -->
+                  <body name="openarm_right_left_finger" pos="0 0.006 0.18">
+                    <inertial pos="0.0064528 0.01702 0.0219685" mass="0.015" diaginertia="0.0001 0.0001 0.00005"/>
+                    <joint name="openarm_right_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" range="0 0.044" class="joint_default"/>
+                    <geom name="right_left_finger_visual" type="mesh" mesh="finger" pos="0 -0.05 -0.673001" class="visual_geom"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <!-- 执行器配置 - 修正关节名称引用 -->
+  <actuator>
+    <!-- 左臂执行器 -->
+    <position name="left_joint1_pos" joint="openarm_left_joint1" class="ratio_base"/>
+    <position name="left_joint2_pos" joint="openarm_left_joint2" class="ratio_base"/>
+    <position name="left_joint3_pos" joint="openarm_left_joint3" class="ratio_mid"/>
+    <position name="left_joint4_pos" joint="openarm_left_joint4" class="ratio_mid"/>
+    <position name="left_joint5_pos" joint="openarm_left_joint5" class="ratio_end"/>
+    <position name="left_joint6_pos" joint="openarm_left_joint6" class="ratio_end"/>
+    <position name="left_joint7_pos" joint="openarm_left_joint7" class="ratio_end"/>
+    <position name="left_finger1_pos" joint="openarm_left_finger_joint1" class="ratio_finger"/>
+    <position name="left_finger2_pos" joint="openarm_left_finger_joint2" class="ratio_finger"/>
+
+    <!-- 右臂执行器 -->
+    <position name="right_joint1_pos" joint="openarm_right_joint1" class="ratio_base"/>
+    <position name="right_joint2_pos" joint="openarm_right_joint2" class="ratio_base"/>
+    <position name="right_joint3_pos" joint="openarm_right_joint3" class="ratio_mid"/>
+    <position name="right_joint4_pos" joint="openarm_right_joint4" class="ratio_mid"/>
+    <position name="right_joint5_pos" joint="openarm_right_joint5" class="ratio_end"/>
+    <position name="right_joint6_pos" joint="openarm_right_joint6" class="ratio_end"/>
+    <position name="right_joint7_pos" joint="openarm_right_joint7" class="ratio_end"/>
+    <position name="right_finger1_pos" joint="openarm_right_finger_joint1" class="ratio_finger"/>
+    <position name="right_finger2_pos" joint="openarm_right_finger_joint2" class="ratio_finger"/>
+  </actuator>
+
+  <!-- 仿真参数 -->
+  <option integrator="implicitfast" timestep="0.001" gravity="0 0 -9.81"/>
+</mujoco>

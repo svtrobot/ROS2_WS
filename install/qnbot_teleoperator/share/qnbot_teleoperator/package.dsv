@@ -1,0 +1,6 @@
+source;share/qnbot_teleoperator/hook/pythonpath.ps1
+source;share/qnbot_teleoperator/hook/pythonpath.dsv
+source;share/qnbot_teleoperator/hook/pythonpath.sh
+source;share/qnbot_teleoperator/hook/ament_prefix_path.ps1
+source;share/qnbot_teleoperator/hook/ament_prefix_path.dsv
+source;share/qnbot_teleoperator/hook/ament_prefix_path.sh

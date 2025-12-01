@@ -1,0 +1,90 @@
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:[m[K In constructor ‘[01m[KControl::Control(openarm::can::socket::OpenArm*, Dynamics*, Dynamics*, std::shared_ptr<RobotSystemState>, double, int, size_t, size_t)[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:49:15:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::dynamics_l_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   49 |     Dynamics *[01;35m[Kdynamics_l_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:48:15:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KDynamics* Control::dynamics_f_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   48 |     Dynamics *[01;35m[Kdynamics_f_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:25:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   25 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:48:15:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::dynamics_f_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   48 |     Dynamics *[01;35m[Kdynamics_f_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:44:39:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<RobotSystemState> Control::robot_state_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   44 |     std::shared_ptr<RobotSystemState> [01;35m[Krobot_state_[m[K;
+      |                                       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:25:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   25 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:44:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::robot_state_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   44 |     std::shared_ptr<RobotSystemState> [01;35m[Krobot_state_[m[K;
+      |                                       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:34:12:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kdouble Control::Ts_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   34 |     double [01;35m[KTs_[m[K;
+      |            [01;35m[K^~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:25:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   25 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:[m[K In constructor ‘[01m[KControl::Control(openarm::can::socket::OpenArm*, Dynamics*, Dynamics*, std::shared_ptr<RobotSystemState>, double, int, std::string, size_t, size_t)[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:49:15:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::dynamics_l_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   49 |     Dynamics *[01;35m[Kdynamics_l_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:48:15:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KDynamics* Control::dynamics_f_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   48 |     Dynamics *[01;35m[Kdynamics_f_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:41:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   41 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:48:15:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::dynamics_f_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   48 |     Dynamics *[01;35m[Kdynamics_f_[m[K;
+      |               [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:44:39:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<RobotSystemState> Control::robot_state_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   44 |     std::shared_ptr<RobotSystemState> [01;35m[Krobot_state_[m[K;
+      |                                       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:41:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   41 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:20[m[K:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:44:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KControl::robot_state_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   44 |     std::shared_ptr<RobotSystemState> [01;35m[Krobot_state_[m[K;
+      |                                       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.hpp:34:12:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kdouble Control::Ts_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   34 |     double [01;35m[KTs_[m[K;
+      |            [01;35m[K^~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/control.cpp:41:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   41 | [01;35m[KControl[m[K::Control(openarm::can::socket::OpenArm* arm, Dynamics* dynamics_l, Dynamics* dynamics_f,
+      | [01;35m[K^~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/dynamics.cpp:[m[K In member function ‘[01m[Kvoid Dynamics::GetGravity(const double*, double*)[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/src/controller/dynamics.cpp:69:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knjoints[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   69 |     const auto [01;35m[Knjoints[m[K = kdl_chain.getNrOfJoints();
+      |                [01;35m[K^~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void LeaderArmThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:57:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   57 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void FollowerArmThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:87:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   87 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void AdminThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_unilateral_control.cpp:133:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  133 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void LeaderArmThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:57:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   57 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void FollowerArmThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:87:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   87 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:[m[K In member function ‘[01m[Kvirtual void AdminThread::on_timer()[m[K’:
+[01m[K/home/openarm/ros2_ws/src/openarm_teleop/control/openarm_bilateral_control.cpp:133:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kelapsed_us[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  133 |         auto [01;35m[Kelapsed_us[m[K =
+      |              [01;35m[K^~~~~~~~~~[m[K

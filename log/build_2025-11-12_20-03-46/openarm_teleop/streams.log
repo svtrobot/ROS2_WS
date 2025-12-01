@@ -1,0 +1,7 @@
+[0.027s] Invoking command in '/home/openarm/ros2_ws/build/openarm_teleop': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8
+[0.092s] [ 38%] Built target openarm_teleop_lib
+[0.127s] [ 53%] Built target comm_test
+[0.129s] [ 69%] Built target gravity_comp
+[0.130s] [ 84%] Built target unilateral_control
+[0.134s] [100%] Built target bilateral_control
+[0.160s] Invoked command in '/home/openarm/ros2_ws/build/openarm_teleop' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_teleop -- -j8 -l8

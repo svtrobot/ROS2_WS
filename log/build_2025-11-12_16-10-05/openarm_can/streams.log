@@ -1,0 +1,70 @@
+[0.026s] Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_can -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_can
+[0.184s] -- The C compiler identification is GNU 11.4.0
+[0.274s] -- The CXX compiler identification is GNU 11.4.0
+[0.283s] -- Detecting C compiler ABI info
+[0.355s] -- Detecting C compiler ABI info - done
+[0.363s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.363s] -- Detecting C compile features
+[0.364s] -- Detecting C compile features - done
+[0.368s] -- Detecting CXX compiler ABI info
+[0.450s] -- Detecting CXX compiler ABI info - done
+[0.458s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.459s] -- Detecting CXX compile features
+[0.459s] -- Detecting CXX compile features - done
+[0.468s] -- Configuring done
+[0.486s] -- Generating done
+[0.494s] -- Build files have been written to: /home/openarm/ros2_ws/build/openarm_can
+[0.497s] Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake /home/openarm/ros2_ws/src/openarm_can -DCMAKE_INSTALL_PREFIX=/home/openarm/ros2_ws/install/openarm_can
+[0.499s] Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+[0.550s] [  6%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/arm_component.cpp.o[0m
+[0.550s] [ 18%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_device_collection.cpp.o[0m
+[0.550s] [ 18%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/gripper_component.cpp.o[0m
+[0.550s] [ 31%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_socket.cpp.o[0m
+[0.550s] [ 31%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/openarm.cpp.o[0m
+[0.558s] [ 37%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor.cpp.o[0m
+[0.558s] [ 50%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device.cpp.o[0m
+[0.558s] [ 50%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_control.cpp.o[0m
+[1.218s] [ 56%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device_collection.cpp.o[0m
+[2.328s] [ 62%] [32m[1mLinking CXX static library libopenarm_can.a[0m
+[2.385s] [ 62%] Built target openarm_can
+[2.412s] [ 68%] [32mBuilding CXX object CMakeFiles/motor-check.dir/setup/motor_check.cpp.o[0m
+[2.416s] [ 75%] [32mBuilding CXX object CMakeFiles/openarm-diagnosis.dir/setup/openarm_can_diagnosis.cpp.o[0m
+[2.416s] [ 81%] [32mBuilding CXX object CMakeFiles/openarm-demo.dir/examples/demo.cpp.o[0m
+[3.398s] [ 87%] [32m[1mLinking CXX executable openarm-demo[0m
+[3.583s] [ 87%] Built target openarm-demo
+[3.829s] [ 93%] [32m[1mLinking CXX executable motor-check[0m
+[3.966s] [ 93%] Built target motor-check
+[3.973s] [100%] [32m[1mLinking CXX executable openarm-diagnosis[0m
+[4.102s] [100%] Built target openarm-diagnosis
+[4.115s] Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --build /home/openarm/ros2_ws/build/openarm_can -- -j8 -l8
+[4.118s] Invoking command in '/home/openarm/ros2_ws/build/openarm_can': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can
+[4.125s] -- Install configuration: ""
+[4.126s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/libopenarm_can.a
+[4.127s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm
+[4.127s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can
+[4.127s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket
+[4.127s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/arm_component.hpp
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/gripper_component.hpp
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/can/socket/openarm.hpp
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_socket.hpp
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_device_collection.hpp
+[4.128s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/canbus/can_device.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_control.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device_collection.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp
+[4.129s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets.cmake
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets-noconfig.cmake
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfig.cmake
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANVersion.cmake
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/lib/pkgconfig/openarm-can.pc
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/motor-check
+[4.130s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/openarm-demo
+[4.131s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/change_baudrate.py
+[4.131s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/configure_socketcan.sh
+[4.131s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/configure_socketcan_4_arms.sh
+[4.132s] -- Installing: /home/openarm/ros2_ws/install/openarm_can/libexec/openarm-can/set_zero.sh
+[4.134s] Invoked command in '/home/openarm/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --install /home/openarm/ros2_ws/build/openarm_can
